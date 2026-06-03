@@ -66,12 +66,12 @@ def is_drop_within_threshold(drop):
                 if month:
                     clean_date = f"{day}/{month}/2026"
         
-        # Manejar formato especial de Nike: "Disponible el 5/6"
+        # Manejar formato especial de Nike: "Disponible el 5/6 a las 7:00"
         if 'Disponible el' in clean_date:
-            match = re.search(r'Disponible el (\d{1,2})/(\d{1,2})', clean_date)
+            match = re.search(r'Disponible el (\d{1,2})/(\d{1,2})(?:\s+a las\s+(\d{1,2}:\d{2}))?', clean_date)
             if match:
-                day, month = match.groups()
-                clean_date = f"{day}/{month}/2026"
+                day, month, hour = match.groups()
+                clean_date = f"{day}/{month}/2026 {hour}" if hour else f"{day}/{month}/2026"
         
         # Limpiar la fecha (remover espacios extra, T de ISO)
         if 'T' in clean_date:
@@ -80,7 +80,9 @@ def is_drop_within_threshold(drop):
         
         # Formatos a intentar (ordenados por probabilidad)
         formats = [
+            '%d/%m/%Y %H:%M',   # 05/06/2026 07:00
             '%d/%m/%Y',         # 05/06/2026
+            '%Y-%m-%d %H:%M',   # 2026-06-05 07:00
             '%Y-%m-%d',         # 2026-06-05
             '%d/%m/%y',         # 05/06/26
             '%d.%m.%Y',         # 05.06.2026

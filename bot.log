@@ -1148,3 +1148,371 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-06-03 18:02:04,851 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
 2026-06-03 18:02:04,855 [INFO] [ENVIADO CON FOTO] X WILLY CHAVARRIA SOCCER SCARF
 2026-06-03 18:02:05,366 [INFO] Próxima comprobación en 30 minutos.
+2026-06-03 18:30:49,872 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/getMe "HTTP/1.1 200 OK"
+2026-06-03 18:30:49,874 [INFO] Bot iniciado: @RedichoBot
+2026-06-03 18:30:50,060 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendMessage "HTTP/1.1 200 OK"
+2026-06-03 18:30:50,062 [INFO] Buscando nuevos drops...
+2026-06-03 18:30:50,611 [INFO] HTTP Request: GET https://www.jdsports.es/hombre/nuevos-lanzamientos "HTTP/1.1 403 Forbidden"
+2026-06-03 18:30:50,612 [WARNING] Error fetching https://www.jdsports.es/hombre/nuevos-lanzamientos: Client error '403 Forbidden' for url 'https://www.jdsports.es/hombre/nuevos-lanzamientos'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-03 18:30:50,613 [INFO] HTTP Request: GET https://www.sivasdescalzo.com/releases "HTTP/1.1 403 Forbidden"
+2026-06-03 18:30:50,615 [WARNING] Error fetching https://www.sivasdescalzo.com/releases: Client error '403 Forbidden' for url 'https://www.sivasdescalzo.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-03 18:30:50,635 [INFO] HTTP Request: GET https://www.hanon-shop.com/collections/upcoming "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:30:50,669 [INFO] HTTP Request: GET https://www.footdistrict.com/releases "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:30:50,675 [INFO] HTTP Request: GET https://www.adidas.es/hombre-zapatillas-nuevos-lanzamientos "HTTP/1.1 403 Forbidden"
+2026-06-03 18:30:50,677 [INFO] HTTP Request: GET https://www.endclothing.com/es/launches "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:30:50,684 [WARNING] Error fetching https://www.adidas.es/hombre-zapatillas-nuevos-lanzamientos: Client error '403 Forbidden' for url 'https://www.adidas.es/hombre-zapatillas-nuevos-lanzamientos'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-03 18:30:50,742 [INFO] HTTP Request: GET https://hanon-shop.com/collections/upcoming "HTTP/1.1 404 Not Found"
+2026-06-03 18:30:50,744 [WARNING] Error fetching https://www.hanon-shop.com/collections/upcoming: Client error '404 Not Found' for url 'https://hanon-shop.com/collections/upcoming'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:30:50,778 [INFO] HTTP Request: GET https://www.packershoes.com/releases "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:30:50,816 [INFO] HTTP Request: GET https://www.footpatrol.com/releases "HTTP/1.1 404 Not Found"
+2026-06-03 18:30:50,820 [INFO] HTTP Request: GET https://footdistrict.com/releases "HTTP/1.1 404 Not Found"
+2026-06-03 18:30:50,826 [WARNING] Error fetching https://www.footpatrol.com/releases: Client error '404 Not Found' for url 'https://www.footpatrol.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:30:50,830 [WARNING] Error fetching https://www.footdistrict.com/releases: Client error '404 Not Found' for url 'https://footdistrict.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:30:50,930 [INFO] HTTP Request: GET https://www.sneakersnstuff.com/es/page/launches "HTTP/1.1 404 Not Found"
+2026-06-03 18:30:50,934 [WARNING] Error fetching https://www.sneakersnstuff.com/es/page/launches: Client error '404 Not Found' for url 'https://www.sneakersnstuff.com/es/page/launches'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:30:51,063 [INFO] HTTP Request: GET https://www.size.es/lanzamientos "HTTP/1.1 200 OK"
+2026-06-03 18:30:51,073 [INFO] HTTP Request: GET https://www.footlocker.es/es/lanzamientos "HTTP/1.1 400 Bad Request"
+2026-06-03 18:30:51,149 [WARNING] Error fetching https://www.footlocker.es/es/lanzamientos: Client error '400 Bad Request' for url 'https://www.footlocker.es/es/lanzamientos'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-06-03 18:30:51,215 [INFO] HTTP Request: GET https://packershoes.com/releases "HTTP/1.1 404 Not Found"
+2026-06-03 18:30:51,235 [WARNING] Error fetching https://www.packershoes.com/releases: Client error '404 Not Found' for url 'https://packershoes.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:30:51,565 [INFO] HTTP Request: GET https://www.bstn.com/eu_es/men/upcoming/footwear?categories=Men~Upcoming~Footwear "HTTP/1.1 200 OK"
+2026-06-03 18:30:51,741 [INFO] HTTP Request: GET https://www.nike.com/es/launch "HTTP/1.1 200 OK"
+2026-06-03 18:30:52,122 [INFO] HTTP Request: GET https://www.endclothing.com/es/launches/all-launches "HTTP/1.1 200 OK"
+2026-06-03 18:30:53,243 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/mind-001-flyknit-hyper-royal "HTTP/1.1 200 OK"
+2026-06-03 18:30:54,030 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/pegasus-premium-white-and-black "HTTP/1.1 200 OK"
+2026-06-03 18:30:55,461 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/pegasus-premium-black-and-sail "HTTP/1.1 200 OK"
+2026-06-03 18:30:56,490 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-max-goadome-low-black "HTTP/1.1 200 OK"
+2026-06-03 18:30:58,006 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-max-iii-cool-grey-and-laser-blue "HTTP/1.1 200 OK"
+2026-06-03 18:30:58,662 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/mind-001-flyknit-bronze-eclipse "HTTP/1.1 200 OK"
+2026-06-03 18:30:59,682 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-trainer-sc-pro-purple "HTTP/1.1 200 OK"
+2026-06-03 18:31:00,728 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/ih3590-237-nike-kids-of-immigrants-mens-jersey-emea "HTTP/1.1 200 OK"
+2026-06-03 18:31:01,413 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-jordan-1-low-travis-scott-shy-pink-and-tropical-pink "HTTP/1.1 200 OK"
+2026-06-03 18:31:02,770 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-jordan-1-low-travis-scott-muslin-and-shy-pink "HTTP/1.1 200 OK"
+2026-06-03 18:31:02,985 [INFO] Total drops encontrados: 63
+2026-06-03 18:31:02,987 [INFO] [ALERT] Drop dentro del umbral: Mind 001 Flyknit Hyper Royal - SNKRS ES (en 2 dias)
+2026-06-03 18:31:02,988 [INFO] [ALERT] Drop dentro del umbral: Air Max III Cool Grey and Laser Blue - SNKRS ES (en 2 dias)
+2026-06-03 18:31:02,988 [INFO] [ALERT] Drop dentro del umbral: Mind 001 Flyknit Bronze Eclipse - SNKRS ES (en 2 dias)
+2026-06-03 18:31:02,988 [INFO] [ALERT] Drop dentro del umbral: ADISTAR XLG 2.0 - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,988 [INFO] [ALERT] Drop dentro del umbral: WMNS AIR MAX 95 BIG BUBBLE - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,988 [INFO] [ALERT] Drop dentro del umbral: ACG PEGASUS TRAIL - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,988 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:31:02,988 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:31:02,989 [INFO] [ALERT] Drop dentro del umbral: x Hidden NY-GEL-KINETIC 2.0 - BSTN Store (en 2 dias)
+2026-06-03 18:31:02,989 [INFO] [ALERT] Drop dentro del umbral: MIND 001 FK QS - BSTN Store (en 2 dias)
+2026-06-03 18:31:02,989 [INFO] [ALERT] Drop dentro del umbral: AIR MAX 90 - BSTN Store (en 2 dias)
+2026-06-03 18:31:02,989 [INFO] [ALERT] Drop dentro del umbral: ANTHONY EDWARDS 2 - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,989 [INFO] [ALERT] Drop dentro del umbral: HARDEN VOLUME 10 - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,989 [INFO] [ALERT] Drop dentro del umbral: TANGUM - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,989 [INFO] [ALERT] Drop dentro del umbral: SC Premiere - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,989 [INFO] [ALERT] Drop dentro del umbral: POWERPHASE - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,990 [INFO] [ALERT] Drop dentro del umbral: BW ARMY - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,990 [INFO] [ALERT] Drop dentro del umbral: STAN SMITH 80s - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,990 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (TD) - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,990 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (PS) - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,990 [INFO] [ALERT] Drop dentro del umbral: x JFG LC 1890 - BSTN Store (en 6 dias)
+2026-06-03 18:31:02,990 [INFO] [ALERT] Drop dentro del umbral: X WILLY CHAVARRIA MEGA - BSTN Store (en 7 dias)
+2026-06-03 18:31:02,990 [INFO] [ALERT] Drop dentro del umbral: ADISTAR XLG 2.0 - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,990 [INFO] [ALERT] Drop dentro del umbral: WC26 FRANCE ENERGY PANT W - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,991 [INFO] [ALERT] Drop dentro del umbral: WC26 NETHERLANDS DF ENERGY PANT W - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,991 [INFO] [ALERT] Drop dentro del umbral: WC26 ENGLAND ENERGY PANT W - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,991 [INFO] [ALERT] Drop dentro del umbral: WMNS AIR MAX 95 BIG BUBBLE - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,991 [INFO] [ALERT] Drop dentro del umbral: ACG PEGASUS TRAIL - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,992 [INFO] [ALERT] Drop dentro del umbral: WC26 NETHERLANDS ENERGY TOP SS - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,992 [INFO] [ALERT] Drop dentro del umbral: WC26 ENGLAND DF ENERGY TOP SS - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,992 [INFO] [ALERT] Drop dentro del umbral: WC26 FRANCE ENERGY TOP SS - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,992 [INFO] [ALERT] Drop dentro del umbral: WC26 ENGLAND DF ENERGY JACKET W - BSTN Store (en 1 dias)
+2026-06-03 18:31:02,992 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:31:02,992 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:31:02,992 [INFO] [ALERT] Drop dentro del umbral: x Hidden NY-GEL-KINETIC 2.0 - BSTN Store (en 2 dias)
+2026-06-03 18:31:02,992 [INFO] [ALERT] Drop dentro del umbral: MIND 001 FK QS - BSTN Store (en 2 dias)
+2026-06-03 18:31:02,993 [INFO] [ALERT] Drop dentro del umbral: AIR MAX 90 - BSTN Store (en 2 dias)
+2026-06-03 18:31:02,993 [INFO] [ALERT] Drop dentro del umbral: ANTHONY EDWARDS 2 - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,993 [INFO] [ALERT] Drop dentro del umbral: HARDEN VOLUME 10 - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,993 [INFO] [ALERT] Drop dentro del umbral: TANGUM - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,993 [INFO] [ALERT] Drop dentro del umbral: SC Premiere - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,993 [INFO] [ALERT] Drop dentro del umbral: POWERPHASE - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,993 [INFO] [ALERT] Drop dentro del umbral: BW ARMY - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,993 [INFO] [ALERT] Drop dentro del umbral: STAN SMITH 80s - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,993 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (TD) - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,993 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (PS) - BSTN Store (en 3 dias)
+2026-06-03 18:31:02,993 [INFO] [ALERT] Drop dentro del umbral: x JFG LC 1890 - BSTN Store (en 6 dias)
+2026-06-03 18:31:02,995 [INFO] [ALERT] Drop dentro del umbral: X WILLY CHAVARRIA LOGO HAT - BSTN Store (en 7 dias)
+2026-06-03 18:31:02,995 [INFO] [ALERT] Drop dentro del umbral: X WILLY CHAVARRIA CREST HAT - BSTN Store (en 7 dias)
+2026-06-03 18:31:02,995 [INFO] [ALERT] Drop dentro del umbral: X WILLY CHAVARRIA SOCCER TEE - BSTN Store (en 7 dias)
+2026-06-03 18:31:02,995 [INFO] [ALERT] Drop dentro del umbral: X WILLY CHAVARRIA GRAPHIC TEE - BSTN Store (en 7 dias)
+2026-06-03 18:31:02,995 [INFO] [ALERT] Drop dentro del umbral: X WILLY CHAVARRIA SOCCER SCARF - BSTN Store (en 7 dias)
+2026-06-03 18:31:02,995 [INFO] Sin novedades.
+2026-06-03 18:31:02,995 [INFO] Próxima comprobación en 30 minutos.
+2026-06-03 18:37:22,379 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/getMe "HTTP/1.1 200 OK"
+2026-06-03 18:37:22,383 [INFO] Bot iniciado: @RedichoBot
+2026-06-03 18:37:22,525 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendMessage "HTTP/1.1 200 OK"
+2026-06-03 18:37:22,527 [INFO] Buscando nuevos drops...
+2026-06-03 18:37:23,231 [INFO] HTTP Request: GET https://www.jdsports.es/hombre/nuevos-lanzamientos "HTTP/1.1 403 Forbidden"
+2026-06-03 18:37:23,234 [INFO] HTTP Request: GET https://www.sivasdescalzo.com/releases "HTTP/1.1 403 Forbidden"
+2026-06-03 18:37:23,239 [WARNING] Error fetching https://www.jdsports.es/hombre/nuevos-lanzamientos: Client error '403 Forbidden' for url 'https://www.jdsports.es/hombre/nuevos-lanzamientos'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-03 18:37:23,240 [WARNING] Error fetching https://www.sivasdescalzo.com/releases: Client error '403 Forbidden' for url 'https://www.sivasdescalzo.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-03 18:37:23,241 [INFO] HTTP Request: GET https://www.endclothing.com/es/launches "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:37:23,249 [INFO] HTTP Request: GET https://www.hanon-shop.com/collections/upcoming "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:37:23,265 [INFO] HTTP Request: GET https://www.adidas.es/hombre-zapatillas-nuevos-lanzamientos "HTTP/1.1 403 Forbidden"
+2026-06-03 18:37:23,268 [WARNING] Error fetching https://www.adidas.es/hombre-zapatillas-nuevos-lanzamientos: Client error '403 Forbidden' for url 'https://www.adidas.es/hombre-zapatillas-nuevos-lanzamientos'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-03 18:37:23,279 [INFO] HTTP Request: GET https://www.footdistrict.com/releases "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:37:23,285 [INFO] HTTP Request: GET https://www.footpatrol.com/releases "HTTP/1.1 404 Not Found"
+2026-06-03 18:37:23,291 [WARNING] Error fetching https://www.footpatrol.com/releases: Client error '404 Not Found' for url 'https://www.footpatrol.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:37:23,295 [INFO] HTTP Request: GET https://www.packershoes.com/releases "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:37:23,336 [INFO] HTTP Request: GET https://www.sneakersnstuff.com/es/page/launches "HTTP/1.1 404 Not Found"
+2026-06-03 18:37:23,343 [WARNING] Error fetching https://www.sneakersnstuff.com/es/page/launches: Client error '404 Not Found' for url 'https://www.sneakersnstuff.com/es/page/launches'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:37:23,357 [INFO] HTTP Request: GET https://hanon-shop.com/collections/upcoming "HTTP/1.1 404 Not Found"
+2026-06-03 18:37:23,359 [WARNING] Error fetching https://www.hanon-shop.com/collections/upcoming: Client error '404 Not Found' for url 'https://hanon-shop.com/collections/upcoming'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:37:23,391 [INFO] HTTP Request: GET https://www.endclothing.com/es/launches/all-launches "HTTP/1.1 200 OK"
+2026-06-03 18:37:23,430 [INFO] HTTP Request: GET https://footdistrict.com/releases "HTTP/1.1 404 Not Found"
+2026-06-03 18:37:23,445 [WARNING] Error fetching https://www.footdistrict.com/releases: Client error '404 Not Found' for url 'https://footdistrict.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:37:23,609 [INFO] HTTP Request: GET https://packershoes.com/releases "HTTP/1.1 404 Not Found"
+2026-06-03 18:37:23,623 [INFO] HTTP Request: GET https://www.footlocker.es/es/lanzamientos "HTTP/1.1 400 Bad Request"
+2026-06-03 18:37:23,628 [WARNING] Error fetching https://www.packershoes.com/releases: Client error '404 Not Found' for url 'https://packershoes.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:37:23,793 [INFO] HTTP Request: GET https://www.size.es/lanzamientos "HTTP/1.1 200 OK"
+2026-06-03 18:37:23,801 [WARNING] Error fetching https://www.footlocker.es/es/lanzamientos: Client error '400 Bad Request' for url 'https://www.footlocker.es/es/lanzamientos'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-06-03 18:37:23,935 [INFO] HTTP Request: GET https://www.bstn.com/eu_es/men/upcoming/footwear?categories=Men~Upcoming~Footwear "HTTP/1.1 200 OK"
+2026-06-03 18:37:24,252 [INFO] HTTP Request: GET https://www.nike.com/es/launch "HTTP/1.1 200 OK"
+2026-06-03 18:37:25,576 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/mind-001-flyknit-hyper-royal "HTTP/1.1 200 OK"
+2026-06-03 18:37:26,447 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/pegasus-premium-white-and-black "HTTP/1.1 200 OK"
+2026-06-03 18:37:28,164 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/pegasus-premium-black-and-sail "HTTP/1.1 200 OK"
+2026-06-03 18:37:29,269 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-max-goadome-low-black "HTTP/1.1 200 OK"
+2026-06-03 18:37:30,144 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-max-iii-cool-grey-and-laser-blue "HTTP/1.1 200 OK"
+2026-06-03 18:37:30,989 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/mind-001-flyknit-bronze-eclipse "HTTP/1.1 200 OK"
+2026-06-03 18:37:32,185 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-trainer-sc-pro-purple "HTTP/1.1 200 OK"
+2026-06-03 18:37:35,862 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/ih3590-237-nike-kids-of-immigrants-mens-jersey-emea "HTTP/1.1 200 OK"
+2026-06-03 18:37:36,970 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-jordan-1-low-travis-scott-shy-pink-and-tropical-pink "HTTP/1.1 200 OK"
+2026-06-03 18:37:37,663 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-jordan-1-low-travis-scott-muslin-and-shy-pink "HTTP/1.1 200 OK"
+2026-06-03 18:37:37,853 [INFO] Total drops encontrados: 51
+2026-06-03 18:37:37,856 [INFO] [ALERT] Drop dentro del umbral: Mind 001 Flyknit Hyper Royal - SNKRS ES (en 2 dias)
+2026-06-03 18:37:37,856 [INFO] [ALERT] Drop dentro del umbral: Air Max III Cool Grey and Laser Blue - SNKRS ES (en 2 dias)
+2026-06-03 18:37:37,856 [INFO] [ALERT] Drop dentro del umbral: Mind 001 Flyknit Bronze Eclipse - SNKRS ES (en 2 dias)
+2026-06-03 18:37:37,856 [INFO] [ALERT] Drop dentro del umbral: ADISTAR XLG 2.0 - BSTN Store (en 1 dias)
+2026-06-03 18:37:37,856 [INFO] [ALERT] Drop dentro del umbral: WMNS AIR MAX 95 BIG BUBBLE - BSTN Store (en 1 dias)
+2026-06-03 18:37:37,856 [INFO] [ALERT] Drop dentro del umbral: ACG PEGASUS TRAIL - BSTN Store (en 1 dias)
+2026-06-03 18:37:37,858 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:37:37,858 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:37:37,858 [INFO] [ALERT] Drop dentro del umbral: x Hidden NY-GEL-KINETIC 2.0 - BSTN Store (en 2 dias)
+2026-06-03 18:37:37,858 [INFO] [ALERT] Drop dentro del umbral: MIND 001 FK QS - BSTN Store (en 2 dias)
+2026-06-03 18:37:37,858 [INFO] [ALERT] Drop dentro del umbral: AIR MAX 90 - BSTN Store (en 2 dias)
+2026-06-03 18:37:37,858 [INFO] [ALERT] Drop dentro del umbral: ANTHONY EDWARDS 2 - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,858 [INFO] [ALERT] Drop dentro del umbral: HARDEN VOLUME 10 - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,859 [INFO] [ALERT] Drop dentro del umbral: TANGUM - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,859 [INFO] [ALERT] Drop dentro del umbral: SC Premiere - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,859 [INFO] [ALERT] Drop dentro del umbral: POWERPHASE - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,859 [INFO] [ALERT] Drop dentro del umbral: BW ARMY - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,859 [INFO] [ALERT] Drop dentro del umbral: STAN SMITH 80s - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,859 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (TD) - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,859 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (PS) - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,859 [INFO] [ALERT] Drop dentro del umbral: x JFG LC 1890 - BSTN Store (en 6 dias)
+2026-06-03 18:37:37,859 [INFO] [ALERT] Drop dentro del umbral: X WILLY CHAVARRIA MEGA - BSTN Store (en 7 dias)
+2026-06-03 18:37:37,860 [INFO] [ALERT] Drop dentro del umbral: ADISTAR XLG 2.0 - BSTN Store (en 1 dias)
+2026-06-03 18:37:37,860 [INFO] [ALERT] Drop dentro del umbral: WMNS AIR MAX 95 BIG BUBBLE - BSTN Store (en 1 dias)
+2026-06-03 18:37:37,860 [INFO] [ALERT] Drop dentro del umbral: ACG PEGASUS TRAIL - BSTN Store (en 1 dias)
+2026-06-03 18:37:37,860 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:37:37,860 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:37:37,861 [INFO] [ALERT] Drop dentro del umbral: x Hidden NY-GEL-KINETIC 2.0 - BSTN Store (en 2 dias)
+2026-06-03 18:37:37,861 [INFO] [ALERT] Drop dentro del umbral: MIND 001 FK QS - BSTN Store (en 2 dias)
+2026-06-03 18:37:37,861 [INFO] [ALERT] Drop dentro del umbral: AIR MAX 90 - BSTN Store (en 2 dias)
+2026-06-03 18:37:37,861 [INFO] [ALERT] Drop dentro del umbral: ANTHONY EDWARDS 2 - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,861 [INFO] [ALERT] Drop dentro del umbral: HARDEN VOLUME 10 - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,861 [INFO] [ALERT] Drop dentro del umbral: TANGUM - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,861 [INFO] [ALERT] Drop dentro del umbral: SC Premiere - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,861 [INFO] [ALERT] Drop dentro del umbral: POWERPHASE - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,862 [INFO] [ALERT] Drop dentro del umbral: BW ARMY - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,862 [INFO] [ALERT] Drop dentro del umbral: STAN SMITH 80s - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,862 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (TD) - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,862 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (PS) - BSTN Store (en 3 dias)
+2026-06-03 18:37:37,862 [INFO] [ALERT] Drop dentro del umbral: x JFG LC 1890 - BSTN Store (en 6 dias)
+2026-06-03 18:37:37,862 [INFO] Sin novedades.
+2026-06-03 18:37:37,862 [INFO] Próxima comprobación en 30 minutos.
+2026-06-03 18:40:49,463 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/getMe "HTTP/1.1 200 OK"
+2026-06-03 18:40:49,467 [INFO] Bot iniciado: @RedichoBot
+2026-06-03 18:40:49,621 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendMessage "HTTP/1.1 200 OK"
+2026-06-03 18:40:49,623 [INFO] Buscando nuevos drops...
+2026-06-03 18:40:50,191 [INFO] HTTP Request: GET https://www.sivasdescalzo.com/releases "HTTP/1.1 403 Forbidden"
+2026-06-03 18:40:50,194 [WARNING] Error fetching https://www.sivasdescalzo.com/releases: Client error '403 Forbidden' for url 'https://www.sivasdescalzo.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-03 18:40:50,208 [INFO] HTTP Request: GET https://www.endclothing.com/es/launches "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:40:50,210 [INFO] HTTP Request: GET https://www.hanon-shop.com/collections/upcoming "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:40:50,218 [INFO] HTTP Request: GET https://www.jdsports.es/hombre/nuevos-lanzamientos "HTTP/1.1 403 Forbidden"
+2026-06-03 18:40:50,220 [WARNING] Error fetching https://www.jdsports.es/hombre/nuevos-lanzamientos: Client error '403 Forbidden' for url 'https://www.jdsports.es/hombre/nuevos-lanzamientos'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-03 18:40:50,222 [INFO] HTTP Request: GET https://www.footdistrict.com/releases "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:40:50,235 [INFO] HTTP Request: GET https://www.packershoes.com/releases "HTTP/1.1 301 Moved Permanently"
+2026-06-03 18:40:50,243 [INFO] HTTP Request: GET https://www.sneakersnstuff.com/es/page/launches "HTTP/1.1 404 Not Found"
+2026-06-03 18:40:50,246 [WARNING] Error fetching https://www.sneakersnstuff.com/es/page/launches: Client error '404 Not Found' for url 'https://www.sneakersnstuff.com/es/page/launches'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:40:50,298 [INFO] HTTP Request: GET https://www.adidas.es/hombre-zapatillas-nuevos-lanzamientos "HTTP/1.1 403 Forbidden"
+2026-06-03 18:40:50,300 [WARNING] Error fetching https://www.adidas.es/hombre-zapatillas-nuevos-lanzamientos: Client error '403 Forbidden' for url 'https://www.adidas.es/hombre-zapatillas-nuevos-lanzamientos'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-03 18:40:50,386 [INFO] HTTP Request: GET https://www.footpatrol.com/releases "HTTP/1.1 404 Not Found"
+2026-06-03 18:40:50,391 [INFO] HTTP Request: GET https://www.endclothing.com/es/launches/all-launches "HTTP/1.1 200 OK"
+2026-06-03 18:40:50,392 [INFO] HTTP Request: GET https://footdistrict.com/releases "HTTP/1.1 404 Not Found"
+2026-06-03 18:40:50,399 [WARNING] Error fetching https://www.footpatrol.com/releases: Client error '404 Not Found' for url 'https://www.footpatrol.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:40:50,402 [WARNING] Error fetching https://www.footdistrict.com/releases: Client error '404 Not Found' for url 'https://footdistrict.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:40:50,421 [INFO] HTTP Request: GET https://hanon-shop.com/collections/upcoming "HTTP/1.1 404 Not Found"
+2026-06-03 18:40:50,424 [WARNING] Error fetching https://www.hanon-shop.com/collections/upcoming: Client error '404 Not Found' for url 'https://hanon-shop.com/collections/upcoming'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:40:50,451 [INFO] HTTP Request: GET https://packershoes.com/releases "HTTP/1.1 404 Not Found"
+2026-06-03 18:40:50,476 [WARNING] Error fetching https://www.packershoes.com/releases: Client error '404 Not Found' for url 'https://packershoes.com/releases'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-03 18:40:50,630 [INFO] HTTP Request: GET https://www.footlocker.es/es/lanzamientos "HTTP/1.1 400 Bad Request"
+2026-06-03 18:40:50,914 [INFO] HTTP Request: GET https://www.size.es/lanzamientos "HTTP/1.1 200 OK"
+2026-06-03 18:40:50,960 [WARNING] Error fetching https://www.footlocker.es/es/lanzamientos: Client error '400 Bad Request' for url 'https://www.footlocker.es/es/lanzamientos'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-06-03 18:40:51,274 [INFO] HTTP Request: GET https://www.nike.com/es/launch "HTTP/1.1 200 OK"
+2026-06-03 18:40:51,634 [INFO] HTTP Request: GET https://www.bstn.com/eu_es/men/upcoming/footwear?categories=Men~Upcoming~Footwear "HTTP/1.1 200 OK"
+2026-06-03 18:40:52,895 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/mind-001-flyknit-hyper-royal "HTTP/1.1 200 OK"
+2026-06-03 18:40:53,632 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/pegasus-premium-white-and-black "HTTP/1.1 200 OK"
+2026-06-03 18:40:55,683 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/pegasus-premium-black-and-sail "HTTP/1.1 200 OK"
+2026-06-03 18:40:56,390 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-max-goadome-low-black "HTTP/1.1 200 OK"
+2026-06-03 18:40:57,236 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-max-iii-cool-grey-and-laser-blue "HTTP/1.1 200 OK"
+2026-06-03 18:40:57,830 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/mind-001-flyknit-bronze-eclipse "HTTP/1.1 200 OK"
+2026-06-03 18:40:58,653 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-trainer-sc-pro-purple "HTTP/1.1 200 OK"
+2026-06-03 18:41:00,096 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/ih3590-237-nike-kids-of-immigrants-mens-jersey-emea "HTTP/1.1 200 OK"
+2026-06-03 18:41:00,937 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-jordan-1-low-travis-scott-shy-pink-and-tropical-pink "HTTP/1.1 200 OK"
+2026-06-03 18:41:01,597 [INFO] HTTP Request: GET https://www.nike.com/es/launch/t/air-jordan-1-low-travis-scott-muslin-and-shy-pink "HTTP/1.1 200 OK"
+2026-06-03 18:41:01,682 [INFO] Total drops encontrados: 51
+2026-06-03 18:41:01,684 [INFO] [ALERT] Drop dentro del umbral: Mind 001 Flyknit Hyper Royal - SNKRS ES (en 2 dias)
+2026-06-03 18:41:01,685 [INFO] [ALERT] Drop dentro del umbral: Air Max III Cool Grey and Laser Blue - SNKRS ES (en 2 dias)
+2026-06-03 18:41:01,686 [INFO] [ALERT] Drop dentro del umbral: Mind 001 Flyknit Bronze Eclipse - SNKRS ES (en 2 dias)
+2026-06-03 18:41:01,686 [INFO] [ALERT] Drop dentro del umbral: ADISTAR XLG 2.0 - BSTN Store (en 1 dias)
+2026-06-03 18:41:01,686 [INFO] [ALERT] Drop dentro del umbral: WMNS AIR MAX 95 BIG BUBBLE - BSTN Store (en 1 dias)
+2026-06-03 18:41:01,686 [INFO] [ALERT] Drop dentro del umbral: ACG PEGASUS TRAIL - BSTN Store (en 1 dias)
+2026-06-03 18:41:01,686 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:41:01,687 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:41:01,687 [INFO] [ALERT] Drop dentro del umbral: x Hidden NY-GEL-KINETIC 2.0 - BSTN Store (en 2 dias)
+2026-06-03 18:41:01,687 [INFO] [ALERT] Drop dentro del umbral: MIND 001 FK QS - BSTN Store (en 2 dias)
+2026-06-03 18:41:01,687 [INFO] [ALERT] Drop dentro del umbral: AIR MAX 90 - BSTN Store (en 2 dias)
+2026-06-03 18:41:01,687 [INFO] [ALERT] Drop dentro del umbral: ANTHONY EDWARDS 2 - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,687 [INFO] [ALERT] Drop dentro del umbral: HARDEN VOLUME 10 - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,687 [INFO] [ALERT] Drop dentro del umbral: TANGUM - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,687 [INFO] [ALERT] Drop dentro del umbral: SC Premiere - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,687 [INFO] [ALERT] Drop dentro del umbral: POWERPHASE - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,688 [INFO] [ALERT] Drop dentro del umbral: BW ARMY - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,688 [INFO] [ALERT] Drop dentro del umbral: STAN SMITH 80s - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,688 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (TD) - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,688 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (PS) - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,688 [INFO] [ALERT] Drop dentro del umbral: x JFG LC 1890 - BSTN Store (en 6 dias)
+2026-06-03 18:41:01,688 [INFO] [ALERT] Drop dentro del umbral: X WILLY CHAVARRIA MEGA - BSTN Store (en 7 dias)
+2026-06-03 18:41:01,688 [INFO] [ALERT] Drop dentro del umbral: ADISTAR XLG 2.0 - BSTN Store (en 1 dias)
+2026-06-03 18:41:01,688 [INFO] [ALERT] Drop dentro del umbral: WMNS AIR MAX 95 BIG BUBBLE - BSTN Store (en 1 dias)
+2026-06-03 18:41:01,689 [INFO] [ALERT] Drop dentro del umbral: ACG PEGASUS TRAIL - BSTN Store (en 1 dias)
+2026-06-03 18:41:01,689 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:41:01,689 [INFO] [ALERT] Drop dentro del umbral: x Andersson Bell Wallabee - BSTN Store (en 2 dias)
+2026-06-03 18:41:01,689 [INFO] [ALERT] Drop dentro del umbral: x Hidden NY-GEL-KINETIC 2.0 - BSTN Store (en 2 dias)
+2026-06-03 18:41:01,689 [INFO] [ALERT] Drop dentro del umbral: MIND 001 FK QS - BSTN Store (en 2 dias)
+2026-06-03 18:41:01,689 [INFO] [ALERT] Drop dentro del umbral: AIR MAX 90 - BSTN Store (en 2 dias)
+2026-06-03 18:41:01,689 [INFO] [ALERT] Drop dentro del umbral: ANTHONY EDWARDS 2 - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,690 [INFO] [ALERT] Drop dentro del umbral: HARDEN VOLUME 10 - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,690 [INFO] [ALERT] Drop dentro del umbral: TANGUM - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,690 [INFO] [ALERT] Drop dentro del umbral: SC Premiere - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,690 [INFO] [ALERT] Drop dentro del umbral: POWERPHASE - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,690 [INFO] [ALERT] Drop dentro del umbral: BW ARMY - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,690 [INFO] [ALERT] Drop dentro del umbral: STAN SMITH 80s - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,690 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (TD) - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,691 [INFO] [ALERT] Drop dentro del umbral: JORDAN 1 RETRO LOW OG (PS) - BSTN Store (en 3 dias)
+2026-06-03 18:41:01,691 [INFO] [ALERT] Drop dentro del umbral: x JFG LC 1890 - BSTN Store (en 6 dias)
+2026-06-03 18:41:01,691 [INFO] 40 nuevo(s) drop(s) encontrado(s).
+2026-06-03 18:41:01,859 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:01,862 [INFO] [ENVIADO CON FOTO] Mind 001 Flyknit Hyper Royal
+2026-06-03 18:41:02,490 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:02,493 [INFO] [ENVIADO CON FOTO] Air Max III Cool Grey and Laser Blue
+2026-06-03 18:41:03,085 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:03,086 [INFO] [ENVIADO CON FOTO] Mind 001 Flyknit Bronze Eclipse
+2026-06-03 18:41:03,681 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:03,683 [INFO] [ENVIADO CON FOTO] ADISTAR XLG 2.0
+2026-06-03 18:41:04,277 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:04,279 [INFO] [ENVIADO CON FOTO] WMNS AIR MAX 95 BIG BUBBLE
+2026-06-03 18:41:04,875 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:04,877 [INFO] [ENVIADO CON FOTO] ACG PEGASUS TRAIL
+2026-06-03 18:41:05,484 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:05,486 [INFO] [ENVIADO CON FOTO] x Andersson Bell Wallabee
+2026-06-03 18:41:06,131 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:06,136 [INFO] [ENVIADO CON FOTO] x Andersson Bell Wallabee
+2026-06-03 18:41:06,732 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:06,735 [INFO] [ENVIADO CON FOTO] x Hidden NY-GEL-KINETIC 2.0
+2026-06-03 18:41:07,329 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:07,331 [INFO] [ENVIADO CON FOTO] MIND 001 FK QS
+2026-06-03 18:41:07,964 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:07,967 [INFO] [ENVIADO CON FOTO] AIR MAX 90
+2026-06-03 18:41:08,578 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:08,581 [INFO] [ENVIADO CON FOTO] ANTHONY EDWARDS 2
+2026-06-03 18:41:09,184 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:09,187 [INFO] [ENVIADO CON FOTO] HARDEN VOLUME 10
+2026-06-03 18:41:09,822 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:09,824 [INFO] [ENVIADO CON FOTO] TANGUM
+2026-06-03 18:41:10,444 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:10,446 [INFO] [ENVIADO CON FOTO] SC Premiere
+2026-06-03 18:41:11,025 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:11,028 [INFO] [ENVIADO CON FOTO] POWERPHASE
+2026-06-03 18:41:11,670 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:11,672 [INFO] [ENVIADO CON FOTO] BW ARMY
+2026-06-03 18:41:12,258 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:12,260 [INFO] [ENVIADO CON FOTO] STAN SMITH 80s
+2026-06-03 18:41:12,863 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:12,865 [INFO] [ENVIADO CON FOTO] JORDAN 1 RETRO LOW OG (TD)
+2026-06-03 18:41:13,477 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:13,479 [INFO] [ENVIADO CON FOTO] JORDAN 1 RETRO LOW OG (PS)
+2026-06-03 18:41:14,126 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:14,128 [INFO] [ENVIADO CON FOTO] x JFG LC 1890
+2026-06-03 18:41:14,725 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:14,726 [INFO] [ENVIADO CON FOTO] X WILLY CHAVARRIA MEGA
+2026-06-03 18:41:15,312 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:15,315 [INFO] [ENVIADO CON FOTO] ADISTAR XLG 2.0
+2026-06-03 18:41:15,927 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:15,930 [INFO] [ENVIADO CON FOTO] WMNS AIR MAX 95 BIG BUBBLE
+2026-06-03 18:41:16,545 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:16,547 [INFO] [ENVIADO CON FOTO] ACG PEGASUS TRAIL
+2026-06-03 18:41:17,205 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:17,208 [INFO] [ENVIADO CON FOTO] x Andersson Bell Wallabee
+2026-06-03 18:41:17,801 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:17,803 [INFO] [ENVIADO CON FOTO] x Andersson Bell Wallabee
+2026-06-03 18:41:18,412 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:18,414 [INFO] [ENVIADO CON FOTO] x Hidden NY-GEL-KINETIC 2.0
+2026-06-03 18:41:19,032 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:19,034 [INFO] [ENVIADO CON FOTO] MIND 001 FK QS
+2026-06-03 18:41:19,631 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:19,633 [INFO] [ENVIADO CON FOTO] AIR MAX 90
+2026-06-03 18:41:20,240 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:20,245 [INFO] [ENVIADO CON FOTO] ANTHONY EDWARDS 2
+2026-06-03 18:41:20,856 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:20,858 [INFO] [ENVIADO CON FOTO] HARDEN VOLUME 10
+2026-06-03 18:41:21,487 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:21,490 [INFO] [ENVIADO CON FOTO] TANGUM
+2026-06-03 18:41:22,079 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:22,082 [INFO] [ENVIADO CON FOTO] SC Premiere
+2026-06-03 18:41:22,692 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:22,694 [INFO] [ENVIADO CON FOTO] POWERPHASE
+2026-06-03 18:41:23,321 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:23,325 [INFO] [ENVIADO CON FOTO] BW ARMY
+2026-06-03 18:41:23,912 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:23,914 [INFO] [ENVIADO CON FOTO] STAN SMITH 80s
+2026-06-03 18:41:24,502 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:24,505 [INFO] [ENVIADO CON FOTO] JORDAN 1 RETRO LOW OG (TD)
+2026-06-03 18:41:25,109 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:25,111 [INFO] [ENVIADO CON FOTO] JORDAN 1 RETRO LOW OG (PS)
+2026-06-03 18:41:25,694 [INFO] HTTP Request: POST https://api.telegram.org/bot8854495558:AAFLxWiNJMg1Ip0eUyPdz7FGmMODLN2KchI/sendPhoto "HTTP/1.1 200 OK"
+2026-06-03 18:41:25,699 [INFO] [ENVIADO CON FOTO] x JFG LC 1890
+2026-06-03 18:41:26,210 [INFO] Próxima comprobación en 30 minutos.

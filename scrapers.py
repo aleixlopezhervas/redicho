@@ -355,6 +355,18 @@ async def scrape_bstn(client):
                                     if not name:
                                         continue
                                     
+                                    # Filtrar solo zapatillas (excluir ropa, accesorios, etc.)
+                                    categories = hit.get('categories', {})
+                                    cat_str = str(categories).lower()
+                                    type_id = str(hit.get('type_id', '')).lower()
+                                    product_type = str(hit.get('product_type', '')).lower()
+                                    sneaker_keywords = ['footwear', 'shoes', 'sneakers', 'zapatillas', 'calzado']
+                                    clothing_keywords = ['apparel', 'clothing', 'ropa', 'accessories', 'accesorios', 'cap', 'hat', 'bag', 'jacket', 'hoodie', 'tee', 'shirt', 'pants', 'shorts', 'socks']
+                                    is_sneaker = any(k in cat_str or k in product_type for k in sneaker_keywords)
+                                    is_clothing = any(k in cat_str or k in product_type or k in name.lower() for k in clothing_keywords)
+                                    if is_clothing and not is_sneaker:
+                                        continue
+                                    
                                     # Obtener precio
                                     price = '?'
                                     price_data = hit.get('price', {})
